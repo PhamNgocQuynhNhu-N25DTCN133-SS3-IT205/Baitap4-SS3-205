@@ -1,0 +1,7 @@
+print('---HỆ THỐNG KHAI BÁO NHÂN SỰ MỚI---')
+user_input = int(input('Vui lòng nhập số lượng nhân sự mới trong tháng này:'))
+while user_input <= 0:
+    print('[LỖI] Số lượng không hợp lệ! Vui lòng nhập một con số lớn hơn 0')
+    user_input = int(input('Vui lòng nhập số lượng nhân sự mới trong tháng này:'))
+print(f'[THÀNH CÔNG]: Đã ghi nhận yêu cầu cấp phát tài sản cho {user_input} nhân sự mới!')
+print('---CHƯƠNG TRÌNH KẾT THÚC---')
